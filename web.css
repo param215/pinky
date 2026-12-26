@@ -296,5 +296,6 @@
 @media(max-width:600px){
     .menu{
         height:100%;
+     display:none;
     }
 }
