@@ -1,0 +1,294 @@
+ .menu {
+     width: 500px;
+     height: 500px;
+     animation: float 3s ease-in-out infinite;
+ }
+
+ @keyframes float {
+     0% {
+         transform: translateY(0);
+     }
+
+     50% {
+         transform: translateY(30px);
+     }
+
+     100% {
+         transform: translateY(0);
+     }
+ }
+
+ .head {
+     font-size: 40px;
+     font-family: cursive;
+}
+ .btn{
+    border: none;
+ }
+
+ .press {
+     font-size: 15px;
+     margin-left: 10px;
+     margin-top: 10px;
+ }
+
+ .press:hover {
+     color: rgb(200, 46, 46);
+ }
+
+ .about {
+     font-family: cursive;
+ }
+
+ .back {
+     background: url(about-2.jpg);
+     background-size: cover;
+     width: 100%;
+     height: 350px;
+     margin-bottom: 30px;
+ }
+
+
+ .right {
+     background: rgb(217, 37, 37) !important;
+ }
+
+ .btn2 {
+     background: rgb(249, 82, 82);
+     color: white;
+ }
+
+ .btn2:hover {
+     background: white;
+     color: rgb(240, 45, 45);
+ }
+
+ .iconbi {
+     background: rgb(234, 206, 206);
+     color: rgb(205, 47, 47);
+ }
+
+ .box:hover .iconbi {
+     background: rgb(205, 47, 47);
+     color: white;
+ }
+
+ .play {
+     width: 50px;
+ }
+
+ .count {
+     background: url(stats-bg.jpg);
+     background-size: cover;
+     background-position: center;
+     width: 100%;
+     height: 300px;
+     position: relative;
+
+ }
+
+ .count:before {
+     position: absolute;
+     background-color: black;
+     content: "";
+     inset: 0px;
+     opacity: 0.5;
+ }
+
+
+ .nav-underline {
+     --bs-nav-underline-gap: 1rem;
+     --bs-nav-underline-border-width: 0.125rem;
+     --bs-nav-underline-link-active-color: #0173ff;
+    gap: var(--bs-nav-underline-gap);
+
+ }
+
+ .pic {
+     width: 60%;
+ }
+
+ .tx {
+     font-size: 20px;
+ }
+
+ q:before {
+     position: relative;
+     top: 30px;
+     color: red;
+     font-size: 80px;
+     line-height: 0;
+
+ }
+
+ q:after {
+     position: relative;
+     color: red;
+     top: 50px;
+     font-size: 80px;
+     line-height: 0;
+
+ }
+
+
+ .event1,
+ .event2,
+ .event3,
+ .event4 {
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     width: 100%;
+     height: 550px;
+     margin: 50px 0px;
+     position: relative;
+
+ }
+
+ .event1:before,
+ .event2:before,
+ .event3:before,
+ .event4:before {
+     position: absolute;
+     background-color: black;
+     content: "";
+     inset: 0px;
+     opacity: 0.5;
+ }
+
+ .event1 {
+     background: url(events-1.jpg);
+ }
+
+ .event2 {
+     background: url(events-2.jpg);
+ }
+
+ .event3 {
+     background: url(events-3.jpg);
+ }
+
+ .event4 {
+     background: url(events-4.jpg);
+ }
+
+ .price {
+     text-decoration: underline 2px red;
+     text-underline-offset: 10px;
+ }
+
+ .chef {
+     box-shadow: 0px 0px 2px grey;
+     border-radius: 5px;
+     transition: 1s all ease;
+     overflow: hidden;
+ }
+
+ .chef:hover {
+     transform: scale(1.1);
+ }
+
+ .brand {
+     background-color: rgb(238, 235, 235);
+     border-radius: 5px;
+     top: 15px;
+     right: -35px;
+     transition: 1s all ease;
+     transition-delay: .5s;
+ }
+
+ .fa-brands {
+     color: gray;
+ }
+
+ .fa-brands:hover {
+     color: black
+ }
+
+ .chef:hover .brand {
+     right: 10px;
+ }
+
+ .textarea {
+     width: 100%;
+     height: 200px;
+ }
+
+ .ccolor {
+     background: rgb(246, 245, 245);
+ }
+
+ .btnn {
+     border: none;
+     color: white;
+ }
+
+ .bgcolor {
+     background: ghostwhite;
+ }
+
+ .gallery1,
+ .gallery2,
+ .gallery3,
+ .gallery4,
+ .gallery5,
+ .gallery6,
+ .gallery7,
+ .gallery8 {
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     margin: 100px 0px;
+     width: 100%;
+     height: 200px;
+ }
+ .gallery1 {
+     background-image: url(gallery-1.jpg);
+ }
+
+ .gallery2 {
+     background-image: url(gallery-2.jpg);
+ }
+
+ .gallery3 {
+     background-image: url(gallery-3.jpg);
+ }
+
+ .gallery4 {
+     background-image: url(gallery-4.jpg);
+ }
+
+ .gallery5 {
+     background-image: url(gallery-5.jpg);
+ }
+
+ .gallery6 {
+     background-image: url(gallery-6.jpg);
+ }
+
+ .gallery7 {
+     background-image: url(gallery-7.jpg);
+ }
+
+ .gallery8 {
+     background-image: url(gallery-8.jpg);
+ }
+ .map{
+    background: rgb(244, 241, 241);
+ }
+
+ iframe{
+    margin-top: 50px;
+    width: 100%;
+    height: 400px;
+ }
+ .add{
+    background: white;
+    box-shadow: 2px 2px 5px gainsboro;
+ }
+ .grey{
+    border-bottom: 1px solid grey;
+ }
+.final{
+    line-height: 10px;
+}

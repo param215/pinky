@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+
+
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="web.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary w-100 position-fixed" style="z-index: 10;">
+      <div class="container">
+
+        <a class="navbar-brand fs-2 fw-semibold" href="#">Yummy<span class="text-danger">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav flex-grow-1 justify-content-center mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#menu">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#event">Events</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#chef">Chefs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          </li>
+          <ul class="navbar-nav justify-content-end mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"><button class="btn btn-danger rounded-pill">Book a Table</button></a>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero section start -->
+
+  <div class="container-fluid py-5 bg-secondary-subtle" id="home">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-12 col-lg-6 d-flex justify-content-center align-items-center pb-2">
+          <div class="left">
+            <h1 class="head">Enjoy Your Healthy <br> Delicious Food</h1>
+            <p class="fs-6">We are team of talented designers making websites with bootstrap</p>
+
+            <div class="red d-flex justify-content-start align-items-center">
+              <button class="btn btn-danger rounded-pill fs-4">Book a Table</button>
+              <i class="bi bi-play-circle fs-2 ms-3 text-danger"></i>
+              <h6 class="press">Watch Video</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 d-flex justify-content-center align-items-center ">
+          <img src="menu-item-1.png" class=" menu img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end Hero section -->
+  <!-- start About us -->
+
+
+  <div class="container-fluid pt-5 " id="about">
+    <div class="row">
+      <div class="col-12 text-center py-5">
+        <h5 class="fs-6 text-secondary">ABOUT US</h><br>
+          <h2 class="about pt-2">LEARN MORE <span class="text-danger">ABOUT US</span></h2>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 px-2 pt-3 col-lg-7">
+          <img src="about.jpg" class="img-fluid w-100 h-75">
+
+          <div class="border border-5 border-secondary text-center mt-4 py-2">
+            <h3>Book a Table</h3>
+            <h4 class="text-danger fs-2">+1 8454 8127 15</h4>
+          </div>
+        </div>
+
+        <div class="col-12 px-5 py-2 col-lg-5">
+          <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt ut labore et
+            dolore magna aliqua.
+          <ul class="list-unstyled">
+            <li class="d-flex align-items-start mb-1">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i><span>Ullamco laboris nisi ut aliquip ex ea
+                commodo consequat.</span>
+            </li>
+            <li class="d-flex align-items-start mb-1">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i><span>Duis aute irure dolor in reprehenderit in
+                voluptate velit.</span>
+            </li>
+            <li class="d-flex align-items-start mb-1">
+              <i class="bi bi-check-circle-fill text-danger me-2"></i><span>Ullamco laboris nisi ut aliqyip ex ea
+                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro
+                dolore eu fugiat nulla pariatur.</span>
+            </li>
+          </ul>
+          <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
+          </p>
+          <div class="back d-flex justify-content-center align-items-center">
+            <img src="play-circle.png" alt="" class="img-fluid play">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end about us -->
+  <!-- start why choose -->
+
+  <div class="container-fluid bg-secondary-subtle why py-5">
+    <div class="container ">
+      <div class="row g-4">
+        <div class=" col-12 col-lg-4 h-100">
+          <div class="right text-white py-4 px-5">
+            <h2 class=" text-white fw-bold py-2">Why Choose Yummy</h2>
+            <p class="py-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+              labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit Asperiores dolores sed et. Tenetur
+              quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis.</p>
+            <button class="btn2 btn d-block m-auto fs-5">Learn More
+              ></button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-8">
+          <div class="row g-4">
+            <div class=" col-12 col-lg-4  ">
+              <div
+                class="box bg-white px-4 py-5 d-flex flex-column justify-content-center align-items-center text-center row-gap-4 ">
+                <i class="iconbi bi-clipboard-data fs-2 rounded-5 py-2 px-3"></i>
+                <h5>Corporis voluptates officia eiusmod</h5>
+                <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div
+                class="box bg-white px-4 py-5 d-flex flex-column justify-content-center align-items-center text-center row-gap-4 ">
+                <i class="iconbi bi-gem fs-2 rounded-5 py-2 px-3"></i>
+                <h5>Ullamco laboris ladore lore pan</h5>
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div
+                class="box bg-white px-4 py-5 d-flex flex-column justify-content-center align-items-center text-center row-gap-4 ">
+                <i class="iconbi bi-inboxes fs-2 rounded-5 py-2 px-3"></i>
+                <h5>Labore consequatur incidid dolore</h5>
+                <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end why choose -->
+  <!-- start counter -->
+
+  <div class="container-fluid count">
+    <div class="container h-100 text-white position-relative">
+      <div class="row h-100 align-items-center ">
+        <div class="col-sm-3 text text-center">
+          <h1 data-purecounter-start="0" data-purecounter-end="235" data-purecounter-duration="5" class="purecounter">
+          </h1>
+          <h6>Clients</h6>
+        </div>
+        <div class="col-sm-3 text text-center">
+          <h1 data-purecounter-start="0" data-purecounter-end="520" data-purecounter-duration="5" class="purecounter">
+          </h1>
+          <h6>Projects</h6>
+        </div>
+        <div class="col-sm-3 text text-center">
+          <h1 data-purecounter-start="0" data-purecounter-end="1455" data-purecounter-duration="5" class="purecounter">
+          </h1>
+          <h6>Hours of Support</h6>
+        </div>
+        <div class="col-sm-3 text text-center">
+          <h1 d1ata-purecounter-start="0" data-purecounter-end="45" data-purecounter-duration="5" class="purecounter">
+          </h1>
+          <h6>Workers</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end counter -->
+  <!-- start menu -->
+
+  <div class="container-fluid pt-5" id="menu">
+    <div class="row">
+      <div class="col-12 text-center pt-5">
+        <P class="text-secondary">OUR MENU</P>
+        <p class="about text-secondary fs-2">Check Our <span class="text-danger">Yummy Menu</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="container justify-content-center">
+
+      <ul class="nav nav-underline mb-3 justify-content-center fs-6 " id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home"
+            type="button" role="tab" aria-controls="pills-home" aria-selected="true">Starters</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile"
+            type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Breakfast</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact"
+            type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Lunch</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-disabled-tab" data-bs-toggle="pill" data-bs-target="#pills-disabled"
+            type="button" role="tab" aria-controls="pills-disabled" aria-selected="false">Dinner</button>
+        </li>
+      </ul>
+
+
+      <div class="container-fluid text-center py-5">
+        <div class="tab-content " id="pills-tabContent">
+          <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"
+            tabindex="0">
+
+            <p class="text-secondary">Menu</p>
+            <h3 class="about text-danger">STARTERS</h3>
+            <div class="container py-3">
+              <div class="row">
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-1 - Copy.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Magnam Tiste</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$5.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-item-2.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Aut Luia</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$14.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-item-3.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Est Eligendi</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$ 8.95</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="container p-3">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-item-4.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-item-5.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center ">
+                  <img src="menu-item-6.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Laboriosam Direva</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$9.95</h4>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"
+            tabindex="0">
+            <p class="text-secondary">Menu</p>
+            <h3 class="about text-danger">BREAKFAST</h3>
+            <div class="container py-3">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-1 - Copy.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Magnam Tiste</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$5.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-2.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Aut Luia</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$14.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-3.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Est Eligendi</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$ 8.95</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="container">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-4.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-5.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-6.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Laboriosam Direva</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$9.95</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab"
+            tabindex="0">
+            <p class="text-secondary">Menu</p>
+            <h3 class="about text-danger">LUNCH</h3>
+            <div class="container py-3">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-1 - Copy.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Magnam Tiste</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$5.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-2.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Aut Luia</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$14.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-3.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Est Eligendi</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$ 8.95</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="container">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-4.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-5.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-6.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Laboriosam Direva</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$9.95</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pills-disabled" role="tabpanel" aria-labelledby="pills-disabled-tab"
+            tabindex="0">
+            <p class="text-secondary">Menu</p>
+            <h3 class="about text-danger">DINNER</h3>
+            <div class="container py-3">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-1 - Copy.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Magnam Tiste</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$5.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-2.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Aut Luia</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$14.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-3.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Est Eligendi</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$ 8.95</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="container">
+              <div class="row ">
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-4.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-5.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Eos Luibusdam</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$12.95</h4>
+                </div>
+                <div class="col-12 col-lg-4 text-center py-3">
+                  <img src="menu-item-6.png" class=" pic img-fluid pb-2">
+                  <h5 class="text-black">Laboriosam Direva</h5>
+                  <p class="text-secondary">Lorem, deren, trataro, filede, nerada</p>
+                  <h4 class="text-danger fw-bold">$9.95</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- end Menu -->
+  <!-- start-slider -->
+
+  <div class="container-fluid bg-secondary-subtle text-center py-5 ">
+    <div class="heading ">
+      <p class="text-secondary">TESTIMONIALS</p>
+      <h3 class="about text-secondary">What Are They <span class=" text-danger">Saying About Us</span></h3>
+    </div>
+    <div class="container d-flex justify-content-center align-items-center w-75">
+
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="row">
+              <div class="col-12 col-lg-8 ">
+                <div
+                  class="border border-4 border-danger border-top-0 border-bottom-0 border-end-0 py-4 text-start text-black ps-3">
+                  <q class="tx">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam maxime aliquid, possimus
+                    veritatis,
+                    ducimus sit exercitationem obcaecati hic, a ad repellendus at omnis veniam quos optio eligendi.</q>
+                  <h5 class="about mt-4">SAUL GOODMAN</h5>
+                  <h6 class="about text-secondary">CEO & FOUNDER</h6>
+                  <div class="star">
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-4">
+                <img src="testimonials-1.jpg" class=" round rounded-circle img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="row">
+              <div class="col-12 col-lg-8">
+                <div
+                  class="border border-4 border-danger border-top-0 border-bottom-0 border-end-0 py-4 text-start text-black ps-3">
+                  <q class="tx">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam maxime aliquid, possimus
+                    veritatis,
+                    ducimus sit exercitationem obcaecati hic, a ad repellendus at omnis veniam quos optio eligendi.</q>
+                  <h5 class="about mt-4">SARA WILSSON</h5>
+                  <h6 class="about text-secondary">DESIGNER</h6>
+                  <div class="star">
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-4">
+                <img src="testimonials-2.jpg" class=" round rounded-circle img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="row">
+              <div class="col-12 col-lg-8">
+                <div
+                  class="border border-4 border-danger border-top-0 border-bottom-0 border-end-0 py-4 text-start text-black ps-3">
+                  <q class="tx">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam maxime aliquid, possimus
+                    veritatis,
+                    ducimus sit exercitationem obcaecati hic, a ad repellendus at omnis veniam quos optio eligendi.</q>
+                  <h5 class="about mt-4">JENA KARLIS</h5>
+                  <h6 class="about text-secondary">STORE OWNER</h6>
+                  <div class="star">
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-4">
+                <img src="testimonials-3.jpg" class=" round rounded-circle img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="row">
+              <div class="col-12 col-lg-8">
+                <div
+                  class="border border-4 border-danger border-top-0 border-bottom-0 border-end-0 py-4 text-start text-black ps-3">
+                  <q class="tx">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam maxime aliquid, possimus
+                    veritatis,
+                    ducimus sit exercitationem obcaecati hic, a ad repellendus at omnis veniam quos optio eligendi.</q>
+                  <h5 class="about mt-4">JOAN LARSON</h5>
+                  <h6 class="about text-secondary">ENTREPRENEUR</h6>
+                  <div class="star">
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                    <i class="fa-solid fa-star fa-lg" style="color: rgb(255, 212, 59);"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-4">
+                <img src="testimonials-4.jpg" class=" round rounded-circle img-fluid ">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- end slider -->
+  <!-- start swiper  -->
+
+  <div class="swiper secondswipe py-4" id="event">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="container-fluid event1 d-flex flex-column justify-content-end">
+          <div class="party text-white position-relative pb-4 px-4">
+            <h5 class="about">CUSTOM PARTIES</h5>
+            <h3 class="price">$99</h3>
+            <p>Culpa labore repudiandae nostrum unde alias animi magnam optio, ex officiis, pariatur itaque assumenda
+              quis sed omnis voluptate!</p>
+
+          </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="container-fluid event2 d-flex flex-column justify-content-end">
+          <div class="party text-white position-relative pb-4 px-4">
+            <h5 class="about">PRIVATE PARTIES</h5>
+            <h3 class="price">$289</h3>
+            <p>Molestias tenetur eaque quia expedita reiciendis odio vero fugiat est harum quos, veritatis ex voluptate
+              velit, error eligendi ipsam neque minus. Asperiores placeat eaque omnis voluptate.</p>
+
+          </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="container-fluid event3 d-flex flex-column justify-content-end">
+          <div class="party text-white position-relative pb-4 px-4">
+            <h5 class="about">BIRTHDAY PARTIES</h5>
+            <h3 class="price">$499</h3>
+            <p>Architecto beatae a deleniti odit optio sit exercitationem repudiandae adipisci inventore eveniet illo
+              voluptate. Nemo nisi aliquid consequatur nam.</p>
+
+          </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="container-fluid event4 d-flex flex-column justify-content-end">
+          <div class="party text-white position-relative pb-4 px-4">
+            <h5 class="about">WEDDING PARTIES</h5>
+            <h3 class="price">$899</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente ex quibusdam
+              nesciunt vel mollitia porro.</p>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- end swiper -->
+  <!-- start chef -->
+
+  <div class="container-fluid text-center py-5" id="chef">
+    <p class="text-secondary pt-5">CHEFS</p>
+    <h2 class="about pt-2 text-secondary">OUR <span class="text-danger">PROFFESIONAL CHEFS</span></h2>
+
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-4 py-5">
+          <div class="chef bg-white text-center position-relative">
+            <div class="brand d-flex flex-column position-absolute gap-3 py-2 px-1">
+              <i class="fa-brands fa-x-twitter fs-5"></i>
+              <i class="fa-brands fa-facebook fs-5"></i>
+              <i class="fa-brands fa-instagram fs-5"></i>
+              <i class="fa-brands fa-square-linkedin fs-5"></i>
+            </div>
+            <img src="chefs-1.jpg" class="img img-fluid">
+            <h4 class="pt-2">Walter White</h4>
+            <h6 class="text-secondary py-1">Master Chef</h6>
+            <p class="pb-4 px-3 fst-italic">Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa
+              quae aut. Ipsum
+              exercitationem iure minima enim corporis et voluptate.</p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4 py-5">
+          <div class="chef bg-white text-center position-relative">
+            <div class="brand d-flex flex-column position-absolute gap-3 py-2 px-1">
+              <i class="fa-brands fa-x-twitter fs-5"></i>
+              <i class="fa-brands fa-facebook fs-5"></i>
+              <i class="fa-brands fa-instagram fs-5"></i>
+              <i class="fa-brands fa-square-linkedin fs-5"></i>
+            </div>
+            <img src="chefs-2.jpg" class="img img-fluid">
+            <h4 class="pt-2">Sarah Jhonson</h4>
+            <h6 class="text-secondary py-1">Patissier</h6>
+            <p class="pb-4 px-3 fst-italic">Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil
+              minima suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4 py-5">
+          <div class="chef bg-white text-center position-relative">
+            <div class="brand d-flex flex-column position-absolute gap-3 py-2 px-1">
+              <i class="fa-brands fa-x-twitter fs-5"></i>
+              <i class="fa-brands fa-facebook fs-5"></i>
+              <i class="fa-brands fa-instagram fs-5"></i>
+              <i class="fa-brands fa-square-linkedin fs-5"></i>
+            </div>
+            <img src="chefs-3.jpg" class="img img-fluid">
+            <h4 class="pt-2">William Anderson</h4>
+            <h6 class="text-secondary py-1">Cook</h6>
+            <p class="pb-4 px-3 fst-italic">Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae
+              deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- end chef -->
+  <!-- start form -->
+
+
+  <div class="container-fluid text-center py-4">
+    <p class="text-secondary">BOOK A TABLE</p>
+    <h2 class="about text-secondary">BOOK YOUR<span class="text-danger">STAY WITH US</span></h2>
+  </div>
+  <div class="container ccolor my-5 ">
+    <div class="row">
+      <div class="col-12 col-lg-4 p-0">
+        <img src="reservation.jpg" alt="" class="img-fluid">
+      </div>
+      <div class="col-12 col-lg-8 d-flex justify-content-center align-items-center py-3">
+        <div class="row g-4">
+          <div class="col-12 col-md-4"><input type="text" class="form-control" id="exampleFormControlInput1"
+              placeholder="Your Name"></div>
+          <div class="col-12 col-md-4"><input type="email" class="form-control" id="exampleFormControlInput1"
+              placeholder="Your Emil"></div>
+          <div class="col-12 col-md-4"><input type="number" class="form-control" id="exampleFormControlInput1"
+              placeholder="Your Number"></div>
+
+          <div class="col-12 col-md-4"><input type="date" class="form-control" id="exampleFormControlInput1"></div>
+          <div class="col-12 col-md-4"><input type="time" class="form-control" id="exampleFormControlInput1"></div>
+          <div class="col-12 col-md-4"><input type="number" class="form-control" id="exampleFormControlInput1"
+              placeholder="# of people"></div>
+          <div class="col-12"><textarea class="textarea form-control"></textarea></div>
+          <div class="col-12 text-center mt-3"><button class="btnn bg-danger fs-5 px-5 py-2">Book a Table</button></div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- form end -->
+  <!-- start gallery -->
+  <div class="container-fluid bgcolor text-center py-5" id="gallery">
+    <p class="text-secondary pt-5">GALLERY</p>
+    <h2 class="about text-secondary pt-3">CHECK<span class="text-danger">OUR GALLERY</span></h2>
+
+    <div class="container pb-5 px-5 ">
+      <div class="swiper mygallery">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="gallery1">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery2">
+
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="gallery3">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery4">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery5">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery6">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery7">
+
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gallery8">
+
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- gallery end -->
+  <!-- start map -->
+
+
+  <div class="container-fluid map text-center py-5" id="contact">
+    <p class="text-secondary pt-5">CONTACT</p>
+    <h2 class="about text-secondary pt-2">NEED HELP?<span class="text-danger"> CONTACT US</span></h2>
+    <div class="container p-0">
+      <div class="row ">
+        <div class="col-12 py-4">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.8882464584703!2d77.08322457528907!3d28.633111275664508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d05c250b4b77b%3A0xf813e751edc7dbe7!2sMAAC%20Janakpuri!5e0!3m2!1sen!2sin!4v1788185902882!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-sm-6">
+          <div class="add d-flex justify-content-start align-items-center py-3 h-100">
+            <div class="icon1 border rounded-circle bg-danger mx-2 px-3 py-2">
+              <i class=" bi bi-geo-alt fs-2 text-white "></i>
+            </div>
+            <div class="text1 text-start ms-2">
+              <h5 class="text-secondary">Address</h5>
+              <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 ">
+          <div class="add d-flex justify-content-start align-items-center py-3 h-100">
+            <div class="icon1 border rounded-circle bg-danger mx-2 px-3 py-2">
+              <i class="bi bi-telephone fs-2 text-white "></i>
+            </div>
+            <div class="text1 text-start ms-2">
+              <h5 class="text-secondary">Call Us</h5>
+              <p>+1 5589 55488 55</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 ">
+          <div class="add d-flex justify-content-start align-items-center py-3 h-100">
+            <div class="icon1 border rounded-circle bg-danger mx-2 px-3 py-2">
+              <i class="bi bi-envelope fs-2 text-white "></i>
+            </div>
+            <div class="text1 text-start ms-2">
+              <h5 class="text-secondary">Email Us</h5>
+              <p>info@example.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 ">
+          <div class="add d-flex justify-content-start align-items-center py-3 h-100">
+            <div class="icon1 border rounded-circle bg-danger mx-2 px-3 py-2">
+              <i class="bi bi-clock fs-2 text-white "></i>
+            </div>
+            <div class="text1 text-start ms-2">
+              <h5 class="text-secondary">Opening Hours</h5>
+              <p><span class="text-black fw-semibold">Mon-Sat:</span> 11AM - 23PM; <span
+                  class="text-black fw-semibold">Sunday:</span> Closed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--half of map section   -->
+
+    <div class="container bg-white p-4 mt-4">
+      <div class="row  g-4">
+        <div class="col-lg-6">
+          <input type="text" class="form-control" placeholder="Name">
+        </div>
+
+        <div class="col-lg-6">
+          <input type="email" class="form-control" placeholder="Your Email">
+        </div>
+
+        <div class="col-12">
+          <input type="text" class="form-control" placeholder="Subject">
+        </div>
+        <div class="col-12">
+          <textarea class="textarea form-control" placeholder="Message"></textarea>
+        </div>
+        <div class="col-12 text-center mt-4">
+          <button class="btnn bg-danger fs-5 px-5 py-2 rounded-pill">Send Message</button>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+
+  <!-- end map -->
+  <!--final  -->
+
+  <div class="container-fluid bg-black text-white">
+    <div class="container py-4 grey">
+      <div class="row g-2">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="adds">
+            <div class="tell d-flex align-items-start">
+              <i class=" bi bi-geo-alt fs-4 text-danger  "></i>
+
+              <div class="last ms-4">
+                <h5>Address</h5>
+                <p>A108 Adam Street<br>
+                  New York, NY 535022
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="adds">
+            <div class="tell d-flex align-items-start">
+              <i class="bi bi-telephone fs-4 text-danger  "></i>
+
+              <div class="last ms-4">
+                <h5>Contact</h5>
+                <p><span class="fw-bold">Phone:</span> +1 5589 55488 55<br>
+                  <span class="fw-bold">Email:</span> info@example.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="adds">
+            <div class="tell d-flex align-items-start">
+              <i class="bi bi-clock fs-4 text-danger  "></i>
+
+              <div class="last ms-4">
+                <h5>Opening Hours</h5>
+                <p><span class="fw-bold">Mon-Sat:</span> 11AM - 23PM<br>
+                  <span class="fw-bold">Sunday:</span> Closed
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="adds">
+            <h5>Follow Us</h5>
+            <div class="fs-4 text-secondary">
+              <i class="bi bi-twitter-x "></i>
+              <i class="bi bi-facebook ms-2"></i>
+              <i class="bi bi-instagram ms-2"></i>
+              <i class="bi bi-linkedin ms-2"></i>
+            </div>
+
+
+
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="col-12 final text-center fs-6 py-4">
+      <p>© Copyright Yummy All Rights Reserved
+      <p>
+      <p>Designed by <span class="text-danger">BootstrapMade </span></p>
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js"></script>
+  <script>
+    new PureCounter();
+  </script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper('.mySwiper', {
+      pagination: {
+        el: '.swiper-pagination',
+      },
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      loop: true,
+    });
+  </script>
+
+  <script>
+    var swiper = new Swiper('.secondswipe', {
+
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      loop: true,
+      breakpoints: {
+        640: {
+          slidesPerView: 1,
+          spaceBetween: 0,
+        },
+        768: {
+          slidesPerView: 2,
+          spaceBetween: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+          spaceBetween: 2,
+        },
+      },
+    });
+  </script>
+
+  <script>
+    var swiper = new Swiper('.mygallery', {
+
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+
+      },
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      loop: true,
+      centeredSlides: true,
+      breakpoints: {
+        640: {
+          slidesPerView: 1,
+          spaceBetween: 0,
+        },
+        768: {
+          slidesPerView: 3,
+          spaceBetween: 5,
+        },
+        1024: {
+          slidesPerView: 5,
+          spaceBetween: 15,
+        },
+      },
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
