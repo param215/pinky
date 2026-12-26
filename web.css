@@ -292,3 +292,9 @@
 .final{
     line-height: 10px;
 }
+
+@media(max-width:600px){
+    .menu{
+        height:100%;
+    }
+}
